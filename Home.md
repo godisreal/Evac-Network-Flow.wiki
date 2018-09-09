@@ -1,6 +1,6 @@
 Welcome to the Evac-Network-Flow wiki!
 
-The original paper of our work is listed as below.  Here we will not further investigate the optimization method, but focus on modeling crowd behavior in a network-flow model.  
+The original paper of our work is listed as below.  Here we will not further investigate the optimization method, but focus on modeling crowd behavior in a network-flow model.  The resulting model is an update of the traditional model introduced in 1980s.  
 
 https://www.engr.uconn.edu/msl/test_data/evacuation.html
 
